@@ -1,0 +1,6 @@
+id=wifi-country-changer
+name=WiFi Country Code Changer
+version=1.0
+versionCode=1
+author=bayasdev
+description=Override WiFi Country Code and bypass regional restrictions
