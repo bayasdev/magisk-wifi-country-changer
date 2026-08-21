@@ -2,6 +2,8 @@
 
 A Magisk module that overrides the WiFi country code on Android devices to bypass regional restrictions and enable access to WiFi channels that may be restricted in certain regions.
 
+For a recovery-flashable alternative that does not require Magisk, see [Android Wi-Fi Country Changer](https://github.com/bayasdev/android-wifi-country-changer).
+
 ## Features
 
 - **Country Code Override**: Forces the WiFi country code to "US" (United States)
